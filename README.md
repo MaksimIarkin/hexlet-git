@@ -1,2 +1,1 @@
-Hello, Hexlet!
-# hexletlearning
+Hello, Hexlet! How are you?
